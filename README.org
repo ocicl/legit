@@ -4,6 +4,6 @@ CL interface to the GIT binary.
 
 |---------+-------------------------------------------|
 | source  | git:https://codeberg.org/shinmera/legit.git |
-| commit  | 877147a                                   |
+| commit  | 2a45428                                   |
 | systems | legit                                     |
 |---------+-------------------------------------------| 
